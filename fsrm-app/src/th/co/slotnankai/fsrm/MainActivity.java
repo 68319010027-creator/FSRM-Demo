@@ -50,7 +50,7 @@ import java.util.Map;
 public class MainActivity extends Activity {
 
     // TODO: เปลี่ยนเป็น IP/โดเมนของเซิร์ฟเวอร์ (มือถือเข้า localhost ของคอมไม่ได้)
-    private static final String START_URL = "http://192.168.40.77/projects/index.php";
+    private static final String START_URL = "http://192.168.1.41/projects/index.php";
     private static final int REQ_FILE = 1001;
     private static final int REQ_TREE = 1002;
     private static final int REQ_CAMERA_PERM = 1003;

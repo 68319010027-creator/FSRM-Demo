@@ -17,7 +17,7 @@
         android:label="FSRM Demo"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
 
         <activity
             android:name="th.co.slotnankai.fsrm.MainActivity"

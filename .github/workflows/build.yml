@@ -25,6 +25,7 @@ jobs:
 
       - name: Build APK
         run: |
+          cp fsrm-app/res/mipmap-xxhdpi/icon-192.png fsrm-app/res/mipmap-xxhdpi/ic_launcher.png
           chmod +x fsrm-app/build.sh
           ./fsrm-app/build.sh
 
